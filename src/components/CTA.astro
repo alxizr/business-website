@@ -1,0 +1,33 @@
+---
+// Reusable dark call-to-action band. Props fall back to `site.cta` defaults.
+import Icon from './Icon.astro';
+import { site } from '../config/site';
+
+interface Props {
+  title?: string;
+  text?: string;
+  buttonLabel?: string;
+  buttonHref?: string;
+}
+
+const {
+  title = site.cta.title,
+  text = site.cta.text,
+  buttonLabel = site.cta.buttonLabel,
+  buttonHref = site.cta.buttonHref,
+} = Astro.props;
+---
+
+<section class="section">
+  <div class="container">
+    <div class="cta-band">
+      <div>
+        <h2>{title}</h2>
+        <p>{text}</p>
+      </div>
+      <a class="btn btn--light" href={buttonHref}>
+        {buttonLabel} <Icon name="arrow" size={16} />
+      </a>
+    </div>
+  </div>
+</section>

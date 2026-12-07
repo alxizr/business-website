@@ -1,0 +1,91 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import PageHeader from '../components/PageHeader.astro';
+import Icon from '../components/Icon.astro';
+import CTA from '../components/CTA.astro';
+import { site } from '../config/site';
+
+const initials = (name: string) =>
+  name
+    .split(' ')
+    .map((word) => word[0])
+    .slice(0, 2)
+    .join('');
+---
+
+<BaseLayout
+  title="About"
+  description="Meridian Studio is a deliberately small team of strategists, designers, and developers working with ambitious businesses since 2014."
+>
+  <PageHeader
+    kicker="About"
+    title="A small studio, on purpose"
+    lede="Big enough to deliver, small enough that the people you meet are the people who do the work."
+  />
+
+  <section class="section">
+    <div class="container about-grid">
+      <div class="about-story">
+        {site.about.story.map((paragraph) => <p>{paragraph}</p>)}
+      </div>
+      <aside class="card about-aside">
+        <p class="pull-quote">“{site.about.pullQuote}”</p>
+        <dl class="fact-list">
+          {
+            site.about.facts.map((fact) => (
+              <div>
+                <dt>{fact.label}</dt>
+                <dd>{fact.value}</dd>
+              </div>
+            ))
+          }
+        </dl>
+      </aside>
+    </div>
+  </section>
+
+  <section class="section section--alt">
+    <div class="container">
+      <div class="section-head">
+        <p class="kicker">Values</p>
+        <h2 class="section-title">How we show up</h2>
+      </div>
+      <div class="grid grid--2">
+        {
+          site.values.map((value) => (
+            <article class="card value-card">
+              <span class="icon-chip">
+                <Icon name={value.icon} size={22} />
+              </span>
+              <h3>{value.title}</h3>
+              <p>{value.description}</p>
+            </article>
+          ))
+        }
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="section-head">
+        <p class="kicker">Team</p>
+        <h2 class="section-title">The people you will work with</h2>
+      </div>
+      <div class="grid grid--3">
+        {
+          site.team.map((member) => (
+            <article class="card team-card">
+              <span class="avatar" aria-hidden="true">{initials(member.name)}</span>
+              <h3>{member.name}</h3>
+              <p class="team-role">{member.role}</p>
+              <p class="team-bio">{member.bio}</p>
+            </article>
+          ))
+        }
+      </div>
+    </div>
+  </section>
+
+  <CTA />
+</BaseLayout>

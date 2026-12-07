@@ -1,0 +1,20 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import BrandMark from '../components/BrandMark.astro';
+---
+
+<BaseLayout title="Page not found" description="The page you are looking for does not exist.">
+  <section class="section notfound">
+    <div class="container">
+      <BrandMark size={40} class="notfound-star" />
+      <p class="kicker">404</p>
+      <h1 class="section-title">We could not find that page</h1>
+      <p class="section-lede">
+        The link may be outdated, or the page may have moved. Let's get you back on track.
+      </p>
+      <div class="hero-actions">
+        <a class="btn btn--primary" href="/">Back to the homepage</a>
+      </div>
+    </div>
+  </section>
+</BaseLayout>

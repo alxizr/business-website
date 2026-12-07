@@ -1,0 +1,107 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import PageHeader from '../components/PageHeader.astro';
+import Icon from '../components/Icon.astro';
+import { site } from '../config/site';
+
+const telHref = `tel:${site.phone.replace(/[^+\d]/g, '')}`;
+---
+
+<BaseLayout
+  title="Contact"
+  description="Tell us about your project — we reply within one business day."
+>
+  <PageHeader
+    kicker="Contact"
+    title="Let's talk about your project"
+    lede="Tell us where you are headed. We reply within one business day with honest next steps — even if we are not the right fit."
+  />
+
+  <section class="section">
+    <div class="container contact-grid">
+      <!--
+        This form is not wired to a backend yet — see the README section
+        "Connect the contact form" for a 5-minute setup (Formspree,
+        Netlify Forms, or your own endpoint).
+      -->
+      <form class="card contact-form" method="post" action="#">
+        <div class="form-row">
+          <div class="field">
+            <label for="name">Name *</label>
+            <input id="name" name="name" type="text" required autocomplete="name" placeholder="Jane Doe" />
+          </div>
+          <div class="field">
+            <label for="email">Email *</label>
+            <input id="email" name="email" type="email" required autocomplete="email" placeholder="jane@company.com" />
+          </div>
+        </div>
+        <div class="form-row">
+          <div class="field">
+            <label for="company">Company</label>
+            <input id="company" name="company" type="text" autocomplete="organization" placeholder="Company name (optional)" />
+          </div>
+          <div class="field">
+            <label for="budget">Project budget</label>
+            <select id="budget" name="budget">
+              <option value="">Prefer not to say</option>
+              <option>Under $5,000</option>
+              <option>$5,000 – $15,000</option>
+              <option>$15,000 – $40,000</option>
+              <option>$40,000+</option>
+            </select>
+          </div>
+        </div>
+        <div class="field">
+          <label for="message">What are you trying to achieve? *</label>
+          <textarea
+            id="message"
+            name="message"
+            required
+            placeholder="A few sentences about your goals, timeline, and anything else that matters."></textarea>
+        </div>
+        <button class="btn btn--primary" type="submit">
+          Send message <Icon name="arrow" size={16} />
+        </button>
+        <p class="form-note">This form is not connected yet — see the README to hook it up in a few minutes.</p>
+      </form>
+
+      <aside class="contact-aside">
+        <div class="card">
+          <h2 class="aside-heading">Reach us directly</h2>
+          <ul class="contact-methods">
+            <li>
+              <span class="icon-chip icon-chip--sm"><Icon name="mail" size={18} /></span>
+              <div>
+                <a href={`mailto:${site.email}`}>{site.email}</a>
+                <small>Email us anytime</small>
+              </div>
+            </li>
+            <li>
+              <span class="icon-chip icon-chip--sm"><Icon name="phone" size={18} /></span>
+              <div>
+                <a href={telHref}>{site.phone}</a>
+                <small>Mon–Fri, 9am–5pm PT</small>
+              </div>
+            </li>
+            <li>
+              <span class="icon-chip icon-chip--sm"><Icon name="pin" size={18} /></span>
+              <div>
+                <span>{site.address}</span>
+                <small>By appointment</small>
+              </div>
+            </li>
+          </ul>
+        </div>
+
+        <div class="card">
+          <h2 class="aside-heading">What happens next</h2>
+          <ol class="next-steps">
+            <li>We reply within one business day.</li>
+            <li>A 30-minute intro call to understand your goals.</li>
+            <li>A fixed proposal within a week — no obligation.</li>
+          </ol>
+        </div>
+      </aside>
+    </div>
+  </section>
+</BaseLayout>

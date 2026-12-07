@@ -1,0 +1,67 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import PageHeader from '../components/PageHeader.astro';
+import Icon from '../components/Icon.astro';
+import CTA from '../components/CTA.astro';
+import { site } from '../config/site';
+---
+
+<BaseLayout
+  title="Services"
+  description="Brand strategy, web design and development, digital marketing, and content — one team from strategy to launch."
+>
+  <PageHeader
+    kicker="Services"
+    title="Everything you need, nothing you don't"
+    lede="Clear scopes, fixed proposals, and senior people doing the work. Here is what we can do together."
+  />
+
+  <section class="section">
+    <div class="container">
+      {
+        site.services.map((service, i) => (
+          <article class="service-detail" id={`s-${String(i + 1).padStart(2, '0')}`}>
+            <div>
+              <span class="icon-chip">
+                <Icon name={service.icon} size={22} />
+              </span>
+              <h2>{service.title}</h2>
+            </div>
+            <div>
+              <p class="service-lede">{service.description}</p>
+              <ul class="deliverables">
+                {service.deliverables.map((item) => (
+                  <li>
+                    <Icon name="check" size={16} />
+                    {item}
+                  </li>
+                ))}
+              </ul>
+            </div>
+          </article>
+        ))
+      }
+    </div>
+  </section>
+
+  <section class="section section--alt">
+    <div class="container">
+      <div class="section-head">
+        <p class="kicker">Questions</p>
+        <h2 class="section-title">Frequently asked</h2>
+      </div>
+      <div class="faq-list">
+        {
+          site.faqs.map((faq) => (
+            <details>
+              <summary>{faq.question}</summary>
+              <p>{faq.answer}</p>
+            </details>
+          ))
+        }
+      </div>
+    </div>
+  </section>
+
+  <CTA />
+</BaseLayout>

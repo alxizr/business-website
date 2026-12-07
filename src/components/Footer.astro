@@ -1,0 +1,70 @@
+---
+import { site } from '../config/site';
+import BrandMark from './BrandMark.astro';
+
+const year = new Date().getFullYear();
+const telHref = `tel:${site.phone.replace(/[^+\d]/g, '')}`;
+---
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a class="brand brand--light" href="/">
+          <BrandMark size={20} />
+          <span>{site.name}</span>
+        </a>
+        <p class="footer-blurb">{site.footerBlurb}</p>
+        <ul class="footer-socials">
+          {
+            site.socials.map((social) => (
+              <li>
+                <a href={social.href} rel="noopener noreferrer">{social.label}</a>
+              </li>
+            ))
+          }
+        </ul>
+      </div>
+
+      <nav class="footer-col" aria-label="Footer pages">
+        <h2 class="footer-heading">Pages</h2>
+        <ul>
+          {
+            site.nav.map((item) => (
+              <li>
+                <a href={item.href}>{item.label}</a>
+              </li>
+            ))
+          }
+        </ul>
+      </nav>
+
+      <div class="footer-col">
+        <h2 class="footer-heading">Services</h2>
+        <ul>
+          {
+            site.services.map((service, i) => (
+              <li>
+                <a href={`/services#s-${String(i + 1).padStart(2, '0')}`}>{service.title}</a>
+              </li>
+            ))
+          }
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h2 class="footer-heading">Contact</h2>
+        <ul class="footer-contact">
+          <li><a href={`mailto:${site.email}`}>{site.email}</a></li>
+          <li><a href={telHref}>{site.phone}</a></li>
+          <li class="footer-address">{site.address}</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>© {year} {site.name}. All rights reserved.</p>
+      <p>Built with <a href="https://astro.build" rel="noopener noreferrer">Astro</a>.</p>
+    </div>
+  </div>
+</footer>
