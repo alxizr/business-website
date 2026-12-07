@@ -27,7 +27,7 @@ self-hosted via [Fontsource](https://fontsource.org), so nothing loads from Goog
 ## 🚀 Quick start
 
 ```sh
-git clone https://github.com/<your-github-username>/business-website.git
+git clone https://github.com/alxizr/business-website.git
 cd business-website
 npm install
 npm run dev
@@ -81,8 +81,9 @@ Open [localhost:4321](http://localhost:4321) — the dev server rebuilds on ever
 1. **Replace the sample content** — edit `src/config/site.ts` (name, tagline,
    contact details, services, testimonials, team, FAQ…). The whole site updates
    automatically.
-2. **Set your domain** — set `url` in `src/config/site.ts` to your production
-   domain (e.g. `https://www.yourdomain.com`). Canonical and social tags turn on
+2. **Set your domain** — `url` in `src/config/site.ts` currently points at GitHub
+   Pages (`https://alxizr.github.io`). When you move to a custom domain, change it
+   (and `base` in `astro.config.mjs`) to match. Canonical and social tags turn on
    automatically.
 3. **Connect the contact form** — see the next section.
 4. **Swap the favicon** — replace `public/favicon.svg` (the current one is a
@@ -116,37 +117,21 @@ Because the site is fully static (`npm run build` → `dist/`), any host works:
 
 - **Vercel / Netlify / Cloudflare Pages** — import this repo, pick "Astro" as the
   framework preset, deploy. Nothing else to configure.
-- **GitHub Pages** — note: on the GitHub **Free** plan, Pages is only available for
-  **public** repos; private repos need GitHub Pro/Team. If you use it, add
-  `.github/workflows/deploy.yml`:
+- **GitHub Pages** — already wired up. This repo ships with
+  `.github/workflows/deploy.yml`, which on every push to `main`:
+  1. enables the Pages site via the GitHub API (one-time, no-op afterwards),
+  2. builds the site with `npm ci` + `npm run build`,
+  3. deploys the `dist/` artifact.
 
-```yaml
-name: Deploy to GitHub Pages
-on:
-  push:
-    branches: [main]
-permissions:
-  contents: read
-  pages: write
-  id-token: write
-jobs:
-  build:
-    runs-on: ubuntu-latest
-    steps:
-      - uses: actions/checkout@v4
-      - uses: withastro/action@v3
-  deploy:
-    needs: build
-    runs-on: ubuntu-latest
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
-    steps:
-      - id: deployment
-        uses: actions/deploy-pages@v4
-```
-
-Remember to also set `url` in `src/config/site.ts` to your deployed domain.
+  Watch the run in the **Actions** tab; the site then serves at
+  `https://alxizr.github.io/business-website/`. Notes:
+  - On the GitHub **Free** plan, Pages is only available for **public** repos —
+    private repos need GitHub Pro/Team. If the deploy step fails with a Pages
+    permission error, that is why: flip the repo to public (Settings → General →
+    Danger Zone → Change visibility) or upgrade, then re-run the workflow.
+  - `site` and `base` live in `astro.config.mjs` (and `url` in
+    `src/config/site.ts`). If you rename the repo, update `base` to match. On a
+    custom domain, set `base: '/'` and `url` to your domain.
 
 ## 🧭 Tech notes
 

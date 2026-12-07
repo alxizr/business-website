@@ -7,6 +7,14 @@
 // automatically. For everyday content edits, no other file needs to change.
 // ─────────────────────────────────────────────────────────────────────────────
 
+// The site is hosted as a GitHub Pages project page at
+// https://alxizr.github.io/business-website/, so every root-relative link must
+// carry the Astro `base` prefix. Pass internal hrefs through this helper when
+// rendering, e.g. href={withBase('/services')}.
+const BASE_PATH = (import.meta.env.BASE_URL ?? '/').replace(/\/$/, '');
+export const withBase = (href: string): string =>
+  href.startsWith('/') ? `${BASE_PATH}${href}` : href;
+
 export type IconName =
   | 'compass'
   | 'layout'
@@ -120,7 +128,7 @@ export const site: SiteConfig = {
   tagline: 'Strategy, design & technology for growing businesses',
   description:
     'Meridian Studio is a full-service studio that helps ambitious businesses grow with clear strategy, thoughtful design, and reliable technology.',
-  url: '',
+  url: 'https://alxizr.github.io',
 
   // ── Contact details ───────────────────────────────────────────────────────
   email: 'hello@meridianstudio.com',

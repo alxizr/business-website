@@ -1,15 +1,22 @@
 ---
-import { site } from '../config/site';
+import { site, withBase } from '../config/site';
 import BrandMark from './BrandMark.astro';
 
-const current = Astro.url.pathname.replace(/\/$/, '') || '/';
+// Strip the Astro `base` prefix (the site lives in a subdirectory on GitHub
+// Pages) so active-link detection compares clean paths.
+const BASE_PATH = (import.meta.env.BASE_URL ?? '/').replace(/\/$/, '');
+const current = (
+  BASE_PATH && Astro.url.pathname.startsWith(BASE_PATH)
+    ? Astro.url.pathname.slice(BASE_PATH.length)
+    : Astro.url.pathname
+).replace(/\/$/, '') || '/';
 const isActive = (href: string) =>
   href === '/' ? current === '/' : current === href || current.startsWith(href + '/');
 ---
 
 <header class="site-header">
   <div class="container header-inner">
-    <a class="brand" href="/">
+    <a class="brand" href={withBase('/')}>
       <BrandMark size={20} />
       <span>{site.name}</span>
     </a>
@@ -19,7 +26,7 @@ const isActive = (href: string) =>
         {
           site.nav.map((item) => (
             <li>
-              <a href={item.href} aria-current={isActive(item.href) ? 'page' : undefined}>
+              <a href={withBase(item.href)} aria-current={isActive(item.href) ? 'page' : undefined}>
                 {item.label}
               </a>
             </li>
@@ -28,7 +35,7 @@ const isActive = (href: string) =>
       </ul>
     </nav>
 
-    <a class="btn btn--primary btn--sm header-cta" href="/contact">Get in touch</a>
+    <a class="btn btn--primary btn--sm header-cta" href={withBase('/contact')}>Get in touch</a>
 
     <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
       <span class="visually-hidden">Toggle menu</span>

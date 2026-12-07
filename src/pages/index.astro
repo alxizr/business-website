@@ -3,7 +3,7 @@ import BaseLayout from '../layouts/BaseLayout.astro';
 import Icon from '../components/Icon.astro';
 import ServiceCard from '../components/ServiceCard.astro';
 import CTA from '../components/CTA.astro';
-import { site } from '../config/site';
+import { site, withBase } from '../config/site';
 
 const hero = site.hero;
 // The emphasis phrase is rendered in italic accent color inside the headline.
@@ -29,8 +29,8 @@ const [before, after = ''] = hero.title.split(hero.emphasis);
       <h1 class="hero-title">{before}<em>{hero.emphasis}</em>{after}</h1>
       <p class="hero-lede">{hero.lede}</p>
       <div class="hero-actions">
-        <a class="btn btn--primary" href={hero.primaryCta.href}>{hero.primaryCta.label}</a>
-        <a class="btn btn--ghost" href={hero.secondaryCta.href}>{hero.secondaryCta.label}</a>
+        <a class="btn btn--primary" href={withBase(hero.primaryCta.href)}>{hero.primaryCta.label}</a>
+        <a class="btn btn--ghost" href={withBase(hero.secondaryCta.href)}>{hero.secondaryCta.label}</a>
       </div>
       <p class="hero-clients">
         <span>Trusted by teams at</span>
@@ -62,7 +62,7 @@ const [before, after = ''] = hero.title.split(hero.emphasis);
             One team from strategy to launch — so nothing gets lost between the plan and the pixels.
           </p>
         </div>
-        <a class="arrow-link" href="/services">All services <Icon name="arrow" size={16} /></a>
+        <a class="arrow-link" href={withBase('/services')}>All services <Icon name="arrow" size={16} /></a>
       </div>
       <div class="grid grid--2">
         {site.services.map((service, index) => <ServiceCard service={service} index={index} />)}

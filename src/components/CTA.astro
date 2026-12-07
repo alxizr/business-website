@@ -1,7 +1,7 @@
 ---
 // Reusable dark call-to-action band. Props fall back to `site.cta` defaults.
 import Icon from './Icon.astro';
-import { site } from '../config/site';
+import { site, withBase } from '../config/site';
 
 interface Props {
   title?: string;
@@ -25,7 +25,7 @@ const {
         <h2>{title}</h2>
         <p>{text}</p>
       </div>
-      <a class="btn btn--light" href={buttonHref}>
+      <a class="btn btn--light" href={withBase(buttonHref)}>
         {buttonLabel} <Icon name="arrow" size={16} />
       </a>
     </div>

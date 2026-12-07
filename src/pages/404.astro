@@ -1,6 +1,7 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
 import BrandMark from '../components/BrandMark.astro';
+import { withBase } from '../config/site';
 ---
 
 <BaseLayout title="Page not found" description="The page you are looking for does not exist.">
@@ -13,7 +14,7 @@ import BrandMark from '../components/BrandMark.astro';
         The link may be outdated, or the page may have moved. Let's get you back on track.
       </p>
       <div class="hero-actions">
-        <a class="btn btn--primary" href="/">Back to the homepage</a>
+        <a class="btn btn--primary" href={withBase('/')}>Back to the homepage</a>
       </div>
     </div>
   </section>

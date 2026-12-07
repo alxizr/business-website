@@ -1,6 +1,6 @@
 ---
 import Icon from './Icon.astro';
-import type { Service } from '../config/site';
+import { withBase, type Service } from '../config/site';
 
 interface Props {
   service: Service;
@@ -15,7 +15,7 @@ const anchor = `s-${String(index + 1).padStart(2, '0')}`;
   <span class="icon-chip"><Icon name={service.icon} size={22} /></span>
   <h3>{service.title}</h3>
   <p>{service.description}</p>
-  <a class="arrow-link" href={`/services#${anchor}`}>
+  <a class="arrow-link" href={withBase(`/services#${anchor}`)}>
     Learn more <Icon name="arrow" size={16} />
   </a>
 </article>

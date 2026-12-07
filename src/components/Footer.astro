@@ -1,5 +1,5 @@
 ---
-import { site } from '../config/site';
+import { site, withBase } from '../config/site';
 import BrandMark from './BrandMark.astro';
 
 const year = new Date().getFullYear();
@@ -10,7 +10,7 @@ const telHref = `tel:${site.phone.replace(/[^+\d]/g, '')}`;
   <div class="container">
     <div class="footer-grid">
       <div class="footer-brand">
-        <a class="brand brand--light" href="/">
+        <a class="brand brand--light" href={withBase('/')}>
           <BrandMark size={20} />
           <span>{site.name}</span>
         </a>
@@ -32,7 +32,7 @@ const telHref = `tel:${site.phone.replace(/[^+\d]/g, '')}`;
           {
             site.nav.map((item) => (
               <li>
-                <a href={item.href}>{item.label}</a>
+                <a href={withBase(item.href)}>{item.label}</a>
               </li>
             ))
           }
@@ -45,7 +45,7 @@ const telHref = `tel:${site.phone.replace(/[^+\d]/g, '')}`;
           {
             site.services.map((service, i) => (
               <li>
-                <a href={`/services#s-${String(i + 1).padStart(2, '0')}`}>{service.title}</a>
+                <a href={withBase(`/services#s-${String(i + 1).padStart(2, '0')}`)}>{service.title}</a>
               </li>
             ))
           }
