@@ -117,18 +117,23 @@ Because the site is fully static (`npm run build` → `dist/`), any host works:
 
 - **Vercel / Netlify / Cloudflare Pages** — import this repo, pick "Astro" as the
   framework preset, deploy. Nothing else to configure.
-- **GitHub Pages** — already wired up. This repo ships with
-  `.github/workflows/deploy.yml`, which on every push to `main`:
-  1. enables the Pages site via the GitHub API (one-time, no-op afterwards),
-  2. builds the site with `npm ci` + `npm run build`,
-  3. deploys the `dist/` artifact.
+- **GitHub Pages** — live at `https://alxizr.github.io/business-website/`.
+  Pages is configured to serve the **`gh-pages` branch** (repo Settings →
+  Pages → Source: `gh-pages`). To publish a new version:
 
-  Watch the run in the **Actions** tab; the site then serves at
-  `https://alxizr.github.io/business-website/`. Notes:
+  ```sh
+  npm run build
+  npx gh-pages -d dist
+  ```
+
+  Optionally, a GitHub Actions workflow (`.github/workflows/deploy.yml`) can
+  automate this on every push to `main` — create it via the GitHub web UI or
+  with a token that has the `workflow` scope, with build job
+  (`actions/checkout` → `setup-node` 24 → `npm ci` → `npm run build` →
+  `upload-pages-artifact` → `deploy-pages`, Pages source "GitHub Actions"),
+  then switch the Pages source to "GitHub Actions". Notes:
   - On the GitHub **Free** plan, Pages is only available for **public** repos —
-    private repos need GitHub Pro/Team. If the deploy step fails with a Pages
-    permission error, that is why: flip the repo to public (Settings → General →
-    Danger Zone → Change visibility) or upgrade, then re-run the workflow.
+    private repos need GitHub Pro/Team.
   - `site` and `base` live in `astro.config.mjs` (and `url` in
     `src/config/site.ts`). If you rename the repo, update `base` to match. On a
     custom domain, set `base: '/'` and `url` to your domain.
