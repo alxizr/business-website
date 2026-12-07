@@ -4,7 +4,7 @@ import BrandMark from '../components/BrandMark.astro';
 import { withBase } from '../config/site';
 ---
 
-<BaseLayout title="Page not found" description="The page you are looking for does not exist.">
+<BaseLayout title="Page not found" description="The page you are looking for does not exist." indexable={false}>
   <section class="section notfound">
     <div class="container">
       <BrandMark size={40} class="notfound-star" />

@@ -140,3 +140,32 @@ Because the site is fully static (`npm run build` → `dist/`), any host works:
 - **Accessibility** — semantic HTML, skip link, focus styles, `aria` attributes,
   keyboard-friendly mobile menu, respects `prefers-reduced-motion`.
 - **SEO** — per-page titles/descriptions, canonical + Open Graph tags, robots.txt.
+
+## 🔍 SEO & AI discoverability
+
+The site is optimized for classic search engines **and** AI assistants /
+answer engines (ChatGPT, Claude, Gemini, Perplexity, Kimi, GLM, MiniMax — the
+GEO/AEO/AIEO stack):
+
+- **Sitemap** — `@astrojs/sitemap` generates `sitemap-index.xml` on every build;
+  referenced from `robots.txt` and `<link rel="sitemap">`.
+- **Structured data** — JSON-LD generated from `site.ts` in
+  `src/config/schema.ts`: Organization + ProfessionalService, WebSite, Service
+  list, FAQPage, Person (team), ContactPage, BreadcrumbList.
+- **Social cards** — Open Graph + Twitter `summary_large_image` tags with a
+  branded `og-image.png` (1200×630).
+- **robots meta** — `index, follow, max-image-preview:large, max-snippet:-1` so
+  snippets and answers can quote the content.
+- **AI-friendly robots.txt** — explicitly welcomes GPTBot, OAI-SearchBot,
+  ChatGPT-User, ClaudeBot/Claude-User/Claude-SearchBot, Google-Extended,
+  PerplexityBot/Perplexity-User, meta-externalagent, Applebot, Amazonbot, CCBot
+  and Bytespider, and points to the sitemap.
+- **llms.txt + llms-full.txt** — generated at build time from `site.ts`
+  (`src/pages/llms.txt.ts`, `src/pages/llms-full.txt.ts`) per the
+  [llmstxt.org](https://llmstxt.org/) convention, giving LLMs a concise
+  overview plus the full site content in one fetch.
+- **404** is `noindex` so it never pollutes indexes.
+
+After deploying, submit the site to [Google Search
+Console](https://search.google.com/search-console) and [Bing
+Webmaster Tools](https://www.bing.com/webmasters) to speed up indexing.

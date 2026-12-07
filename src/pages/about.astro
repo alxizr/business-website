@@ -4,6 +4,7 @@ import PageHeader from '../components/PageHeader.astro';
 import Icon from '../components/Icon.astro';
 import CTA from '../components/CTA.astro';
 import { site } from '../config/site';
+import { teamSchemas, breadcrumbSchema } from '../config/schema';
 
 const initials = (name: string) =>
   name
@@ -16,6 +17,7 @@ const initials = (name: string) =>
 <BaseLayout
   title="About"
   description="Meridian Studio is a deliberately small team of strategists, designers, and developers working with ambitious businesses since 2014."
+  schema={[...teamSchemas(), breadcrumbSchema([{ name: 'About', href: '/about' }])]}
 >
   <PageHeader
     kicker="About"

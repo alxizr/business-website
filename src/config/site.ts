@@ -113,6 +113,16 @@ export interface SiteConfig {
     facts: { label: string; value: string }[];
   };
   faqs: Faq[];
+  /** Structured postal address mirroring `address` — feeds schema.org markup. */
+  postalAddress: {
+    streetAddress: string;
+    addressLocality: string;
+    addressRegion: string;
+    postalCode: string;
+    addressCountry: string;
+  };
+  /** Human-readable price range hint — feeds schema.org markup. */
+  priceRange: string;
   cta: {
     title: string;
     text: string;
@@ -134,6 +144,14 @@ export const site: SiteConfig = {
   email: 'hello@meridianstudio.com',
   phone: '+1 (555) 012-3456',
   address: '123 Harbor Lane, Suite 400 · Portland, OR 97204',
+  postalAddress: {
+    streetAddress: '123 Harbor Lane, Suite 400',
+    addressLocality: 'Portland',
+    addressRegion: 'OR',
+    postalCode: '97204',
+    addressCountry: 'US',
+  },
+  priceRange: '$8,000–$40,000 per project',
   socials: [
     { label: 'LinkedIn', href: 'https://www.linkedin.com/company/your-handle' },
     { label: 'Instagram', href: 'https://www.instagram.com/your-handle' },
