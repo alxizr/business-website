@@ -27,6 +27,7 @@ export type IconName =
   | 'pin'
   | 'check'
   | 'arrow'
+  | 'chevron'
   | 'star';
 
 export interface NavLink {
@@ -346,16 +347,24 @@ export const site: SiteConfig = {
   },
 
   // ── FAQ (services) ─────────────────────────────────────────────────────────
+  // Each answer leads with the direct answer in the first sentence — answer
+  // engines (Google AI Overviews, ChatGPT, Perplexity, Claude) lift FAQ
+  // content verbatim, so front-load the facts and keep context second.
   faqs: [
     {
       question: 'How much does a project cost?',
       answer:
-        'Most brand and website projects land between $8k and $40k depending on scope. After a short discovery call we send a fixed proposal — no surprises, no hourly meters running.',
+        'Most brand and website projects land between $8,000 and $40,000 depending on scope. After a short discovery call we send a fixed proposal with one clear price — no hourly meters running and no surprises.',
     },
     {
       question: 'How long does a website take?',
       answer:
-        'A focused marketing site typically takes 6–10 weeks from kickoff to launch, including strategy, design, build, and content.',
+        'A focused marketing site typically takes 6–10 weeks from kickoff to launch, including strategy, design, build, and content. Larger brand engagements can run 12–16 weeks.',
+    },
+    {
+      question: 'What does your process look like?',
+      answer:
+        'Four phases: Discover, Design, Build, and Grow. You see progress every week, and the same senior team carries your project from strategy to launch — nothing gets lost in a handoff.',
     },
     {
       question: 'Do you work with small businesses?',
@@ -365,7 +374,17 @@ export const site: SiteConfig = {
     {
       question: 'What do you need from us to start?',
       answer:
-        'One decision-maker, honest feedback, and whatever brand assets you already have. We take it from there.',
+        'One decision-maker, honest feedback, and whatever brand assets you already have. We take it from there — no homework packet required.',
+    },
+    {
+      question: 'Do you offer support after launch?',
+      answer:
+        'Yes. Every project includes a post-launch check-in, and most clients keep a simple monthly retainer for updates, content changes, and performance reviews.',
+    },
+    {
+      question: 'Who owns the work when the project ends?',
+      answer:
+        'You do. On final payment, all designs, code, content, and accounts are yours — transferred in full and documented, so you are never locked in.',
     },
   ],
 

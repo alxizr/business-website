@@ -893,7 +893,9 @@ a:hover {
 }
 
 /* --------------------------------------------------------------------------
-   FAQ
+   FAQ — native <details> accordion styled as interactive cards. The chevron
+   rotates open and answers fade in; all motion is disabled under
+   prefers-reduced-motion.
    -------------------------------------------------------------------------- */
 
 .faq-list {
@@ -907,6 +909,21 @@ a:hover {
   border: 1px solid var(--line);
   border-radius: var(--radius);
   padding: 0;
+  /* Deep-linked cards land below the sticky header, not underneath it. */
+  scroll-margin-top: 5.5rem;
+  transition:
+    border-color 0.2s ease,
+    box-shadow 0.2s ease;
+}
+
+/* Cards hint their interactivity on hover; the open card gets a quiet accent. */
+.faq-list details:hover,
+.faq-list details[open] {
+  border-color: var(--accent);
+}
+
+.faq-list details[open] {
+  box-shadow: var(--shadow-sm);
 }
 
 .faq-list summary {
@@ -920,26 +937,70 @@ a:hover {
   /* Full-width, 56px-tall touch target (was a 28px text-only strip). */
   min-height: 3.5rem;
   padding: 1rem 1.4rem;
+  border-radius: inherit;
 }
 
 .faq-list summary::-webkit-details-marker {
   display: none;
 }
 
-.faq-list summary::after {
-  content: '+';
-  font-size: 1.45rem;
-  line-height: 1;
-  color: var(--accent-deep);
+.faq-list summary:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: -2px;
 }
 
-.faq-list details[open] summary::after {
-  content: '–';
+/* Chevron indicator rotates instead of swapping +/– characters. */
+.faq-list .faq-chevron {
+  flex: none;
+  color: var(--accent-deep);
+  transition: transform 0.25s ease;
+}
+
+.faq-list details[open] .faq-chevron {
+  transform: rotate(180deg);
 }
 
 .faq-list details p {
   padding: 0 1.4rem 1.05rem;
   color: var(--ink-soft);
+}
+
+/* Answer content fades in as the card expands. */
+.faq-list details[open] > p {
+  animation: faq-reveal 0.25s ease;
+}
+
+@keyframes faq-reveal {
+  from {
+    opacity: 0;
+    transform: translateY(-4px);
+  }
+
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+/* "Ask us directly" line under the list. */
+.faq-more {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.25rem 0.6rem;
+  margin-top: 1.6rem;
+  color: var(--ink-soft);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .faq-list details,
+  .faq-list .faq-chevron {
+    transition: none;
+  }
+
+  .faq-list details[open] > p {
+    animation: none;
+  }
 }
 
 /* --------------------------------------------------------------------------

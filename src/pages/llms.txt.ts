@@ -23,7 +23,7 @@ Team: ${site.about.facts.find((f) => f.label === 'Team size')?.value ?? 'small t
 ## Pages
 
 - [Home](${pageUrl('/')}): Hero, services overview, process, testimonials, call to action.
-- [Services](${pageUrl('services')}): Full service breakdown with deliverables and FAQ (pricing, timelines, working with small businesses).
+- [Services](${pageUrl('services')}): Full service breakdown with deliverables, plus FAQ covering pricing, timelines, process, working with small businesses, post-launch support, and ownership.
 - [About](${pageUrl('about')}): Studio story, values, and team.
 - [Contact](${pageUrl('contact')}): Contact form, direct contact methods, and what happens next.
 

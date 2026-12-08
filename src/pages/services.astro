@@ -3,8 +3,12 @@ import BaseLayout from '../layouts/BaseLayout.astro';
 import PageHeader from '../components/PageHeader.astro';
 import Icon from '../components/Icon.astro';
 import CTA from '../components/CTA.astro';
-import { site } from '../config/site';
+import { site, withBase } from '../config/site';
 import { servicesSchema, faqSchema, breadcrumbSchema } from '../config/schema';
+
+// Stable per-question anchors (#faq-…) for deep links, sharing, and AI citations.
+const faqSlug = (question: string) =>
+  question.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/(^-+|-+$)/g, '');
 ---
 
 <BaseLayout
@@ -46,7 +50,7 @@ import { servicesSchema, faqSchema, breadcrumbSchema } from '../config/schema';
     </div>
   </section>
 
-  <section class="section section--alt">
+  <section class="section section--alt" id="faq">
     <div class="container">
       <div class="section-head">
         <p class="kicker">Questions</p>
@@ -55,15 +59,35 @@ import { servicesSchema, faqSchema, breadcrumbSchema } from '../config/schema';
       <div class="faq-list">
         {
           site.faqs.map((faq) => (
-            <details>
-              <summary>{faq.question}</summary>
+            <details id={`faq-${faqSlug(faq.question)}`}>
+              <summary>
+                <span>{faq.question}</span>
+                <Icon name="chevron" size={18} class="faq-chevron" />
+              </summary>
               <p>{faq.answer}</p>
             </details>
           ))
         }
       </div>
+      <p class="faq-more">
+        <span>Still have a question we didn't cover?</span>
+        <a class="arrow-link" href={withBase('/contact')}>
+          Ask us directly <Icon name="arrow" size={16} />
+        </a>
+      </p>
     </div>
   </section>
+
+  <script>
+    // Open the FAQ card targeted by the URL hash (#faq-…) so deep links,
+    // search-engine jumps, and AI citations land on a visible answer.
+    const openHashTarget = () => {
+      const el = document.getElementById(location.hash.slice(1));
+      if (el?.tagName === 'DETAILS') el.open = true;
+    };
+    addEventListener('hashchange', openHashTarget);
+    openHashTarget();
+  </script>
 
   <CTA />
 </BaseLayout>
