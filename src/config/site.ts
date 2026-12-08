@@ -152,7 +152,7 @@ export const site: SiteConfig = {
     postalCode: '97204',
     addressCountry: 'US',
   },
-  priceRange: '$8,000–$40,000 per project',
+  priceRange: '$50,000–$100,000+ per project',
   socials: [
     { label: 'LinkedIn', href: 'https://www.linkedin.com/company/your-handle' },
     { label: 'Instagram', href: 'https://www.instagram.com/your-handle' },
@@ -354,7 +354,7 @@ export const site: SiteConfig = {
     {
       question: 'How much does a project cost?',
       answer:
-        'Most brand and website projects land between $8,000 and $40,000 depending on scope. After a short discovery call we send a fixed proposal with one clear price — no hourly meters running and no surprises.',
+        'Most proposals start between $50,000 and $100,000, depending on scope, timeline, and other factors. After a short discovery call we send a fixed proposal with one clear price — no hourly meters running and no surprises.',
     },
     {
       question: 'How long does a website take?',
