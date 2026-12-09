@@ -1,0 +1,190 @@
+# Meridian Studio
+
+> Meridian Studio is an engineering-led studio: production software, Android and iOS apps, AI and agent systems — plus the strategy, design, and web work that takes them to market.
+
+URL: https://alxizr.github.io/business-website/
+Email: hello@meridianstudio.com
+Phone: +1 (555) 012-3456
+Address: 123 Harbor Lane, Suite 400 · Portland, OR 97204
+Slogan: Strategy, design & technology for growing businesses
+LinkedIn: https://www.linkedin.com/company/your-handle
+Instagram: https://www.instagram.com/your-handle
+X / Twitter: https://x.com/your-handle
+
+## Overview
+
+A full-service studio for ambitious businesses. Strategy, design, and technology under one roof.
+
+## Services
+
+### Software Engineering
+
+Applications, APIs, and integrations designed, built, and kept running in production — by engineers who ship to real users, not to slide decks.
+
+Deliverables:
+- Application & platform development
+- API design & third-party integrations
+- Cloud infrastructure & CI/CD
+- Code audits & legacy modernization
+
+### Mobile Engineering
+
+Native Android and iOS apps shipped to both stores — performance, offline-first data, and release engineering that lands updates without drama.
+
+Deliverables:
+- Native Android (Kotlin)
+- Native iOS (Swift)
+- App Store & Play Store launch
+- Crash monitoring & release engineering
+
+### AI Engineering
+
+LLM-powered features that survive contact with production — retrieval, evaluation, and cost budgets included, because a demo is not a product.
+
+Deliverables:
+- LLM feature design & integration
+- Retrieval & RAG pipelines
+- Evaluation, monitoring & guardrails
+- Latency & cost optimization
+
+### Agent Engineering
+
+Agents that do real work — tool use, feedback loops, and humans in control — deployed against workflows that measurably pay for themselves.
+
+Deliverables:
+- Agent workflow design
+- Tool & API integration
+- Agent evaluation & safety rails
+- Human-in-the-loop review
+
+### Brand Strategy
+
+We define what makes you different and turn it into a story your customers understand — and remember.
+
+Deliverables:
+- Brand audit & research
+- Positioning and messaging
+- Naming and verbal identity
+- Visual identity direction
+
+### Web Design & Development
+
+Fast, accessible websites built on modern technology — designed to convert and easy for your team to maintain.
+
+Deliverables:
+- UX/UI design
+- Astro or React development
+- CMS integration
+- Performance optimization
+
+### Digital Marketing
+
+Campaigns grounded in strategy — from SEO to email — that move the numbers you actually care about.
+
+Deliverables:
+- SEO & content strategy
+- Email campaigns
+- Analytics & reporting
+- Paid campaign management
+
+### Content & Copywriting
+
+Words that sound like you and sell what you do — across your site, campaigns, and collateral.
+
+Deliverables:
+- Website copywriting
+- Brand voice guidelines
+- Case studies
+- Editorial calendars
+
+## Our process
+
+01 — Discover: We learn your business, market, and goals — and agree on what success looks like before anything is designed.
+
+02 — Design: We explore directions, share our thinking openly, and refine one concept into something you are proud of.
+
+03 — Build: We implement with care — clean code, real content, and rigorous testing on every device that matters.
+
+04 — Grow: We launch, measure what matters, and keep improving — so the site keeps earning its keep.
+
+## About
+
+Meridian Studio started in 2014 with a simple observation: most businesses do not need more marketing — they need clearer thinking about what they are and who they serve.
+
+Today we are a team of strategists, designers, and developers who believe great work comes from long partnerships. From the beginning, most of our projects have arrived through referrals and returning clients.
+
+We stay deliberately small, work with a handful of clients at a time, and measure our success by yours: more inquiries, clearer positioning, and a website your whole team is proud to send people to.
+
+Quote: "Good strategy tells you what not to do. Good design makes the rest inevitable."
+
+Founded: 2014
+Headquarters: Portland, OR
+Team size: 9 people
+Clients served: 140+
+
+## Values
+
+**Clarity first** — If it does not make sense to your customers, nothing else matters. Every project starts with the message.
+
+**Honest timelines** — We commit to dates we can keep, and we tell you early when something changes — because surprises are for birthdays.
+
+**Craft in the details** — Kerning, page speed, the exact shade of teal — the small things are not the small things. They are the work.
+
+**Long-term partnership** — Most of our work comes from clients we have already worked with. That is not luck — that is the plan.
+
+## Team
+
+**Alex Morgan** — Founder & Strategy Director. Twenty-plus years helping brands find their footing — from two-person startups to the Fortune 500.
+
+**Priya Raman** — Design Lead. Believes good design is mostly good listening. Previously at two award-winning studios.
+
+**Tom Bergström** — Lead Developer. Builds fast, accessible websites — and the systems that keep them that way.
+
+## Testimonials
+
+> "Meridian rebuilt our website in eight weeks and qualified inquiries doubled. They think like partners, not vendors." — Sarah Chen, Founder, Bloomfield & Co.
+
+> "The strategy work alone was worth the engagement. For the first time, our whole team tells the same story in every pitch." — Daniel Okafor, CEO, Northgate Logistics
+
+## Frequently asked questions
+
+**How much does a project cost?**
+
+Most proposals start between $50,000 and $100,000, depending on scope, timeline, and other factors. After a short discovery call we send a fixed proposal with one clear price — no hourly meters running and no surprises.
+
+**How long does a website take?**
+
+A focused marketing site typically takes 6–10 weeks from kickoff to launch, including strategy, design, build, and content. Larger brand engagements can run 12–16 weeks.
+
+**How long do apps and AI systems take?**
+
+A first mobile release typically takes 3–5 months to reach the stores. AI features and agents are faster — most land in 6–10 weeks, with the second half spent on evaluation, guardrails, and cost control rather than the demo. Agents that touch real workflows start with a paid pilot, then scale.
+
+**What does your process look like?**
+
+Four phases: Discover, Design, Build, and Grow. You see progress every week, and the same senior team carries your project from strategy to launch — nothing gets lost in a handoff.
+
+**Do you work with small businesses?**
+
+Yes — about half of our clients are teams of ten or fewer. We scope the work to fit real budgets and keep the process simple.
+
+**What do you need from us to start?**
+
+One decision-maker, honest feedback, and whatever brand assets you already have. We take it from there — no homework packet required.
+
+**Do you offer support after launch?**
+
+Yes. Every project includes a post-launch check-in, and most clients keep a simple monthly retainer for updates, content changes, and performance reviews.
+
+**Who owns the work when the project ends?**
+
+You do. On final payment, all designs, code, content, and accounts are yours — transferred in full and documented, so you are never locked in.
+
+## Contact
+
+- Email: hello@meridianstudio.com
+- Phone: +1 (555) 012-3456 (Mon–Fri, 9am–5pm PT)
+- Address: 123 Harbor Lane, Suite 400 · Portland, OR 97204 (by appointment)
+- What happens next: we reply within one business day, a 30-minute intro call follows, and you receive a fixed proposal within a week — no obligation.
+
+Full contact page: https://alxizr.github.io/business-website/contact/

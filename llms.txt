@@ -1,0 +1,41 @@
+# Meridian Studio
+
+> Meridian Studio is an engineering-led studio: production software, Android and iOS apps, AI and agent systems — plus the strategy, design, and web work that takes them to market. Based in Portland, OR, founded in 2014.
+
+Contact: hello@meridianstudio.com · +1 (555) 012-3456 · 123 Harbor Lane, Suite 400 · Portland, OR 97204
+Typical engagement: $50,000–$100,000+ per project. Marketing websites launch in 6–10 weeks.
+Team: 9 people · 140+ clients served · 96% of clients return or refer.
+
+## Pages
+
+- [Home](https://alxizr.github.io/business-website/): Hero, services overview, process, testimonials, call to action.
+- [Services](https://alxizr.github.io/business-website/services/): Full service breakdown with deliverables, plus FAQ covering pricing, timelines, process, working with small businesses, post-launch support, and ownership.
+- [About](https://alxizr.github.io/business-website/about/): Studio story, values, and team.
+- [Contact](https://alxizr.github.io/business-website/contact/): Contact form, direct contact methods, and what happens next.
+
+## Services
+
+- **Software Engineering**: Applications, APIs, and integrations designed, built, and kept running in production — by engineers who ship to real users, not to slide decks. Deliverables: Application & platform development, API design & third-party integrations, Cloud infrastructure & CI/CD, Code audits & legacy modernization.
+- **Mobile Engineering**: Native Android and iOS apps shipped to both stores — performance, offline-first data, and release engineering that lands updates without drama. Deliverables: Native Android (Kotlin), Native iOS (Swift), App Store & Play Store launch, Crash monitoring & release engineering.
+- **AI Engineering**: LLM-powered features that survive contact with production — retrieval, evaluation, and cost budgets included, because a demo is not a product. Deliverables: LLM feature design & integration, Retrieval & RAG pipelines, Evaluation, monitoring & guardrails, Latency & cost optimization.
+- **Agent Engineering**: Agents that do real work — tool use, feedback loops, and humans in control — deployed against workflows that measurably pay for themselves. Deliverables: Agent workflow design, Tool & API integration, Agent evaluation & safety rails, Human-in-the-loop review.
+- **Brand Strategy**: We define what makes you different and turn it into a story your customers understand — and remember. Deliverables: Brand audit & research, Positioning and messaging, Naming and verbal identity, Visual identity direction.
+- **Web Design & Development**: Fast, accessible websites built on modern technology — designed to convert and easy for your team to maintain. Deliverables: UX/UI design, Astro or React development, CMS integration, Performance optimization.
+- **Digital Marketing**: Campaigns grounded in strategy — from SEO to email — that move the numbers you actually care about. Deliverables: SEO & content strategy, Email campaigns, Analytics & reporting, Paid campaign management.
+- **Content & Copywriting**: Words that sound like you and sell what you do — across your site, campaigns, and collateral. Deliverables: Website copywriting, Brand voice guidelines, Case studies, Editorial calendars.
+
+## FAQ
+
+- **How much does a project cost?** Most proposals start between $50,000 and $100,000, depending on scope, timeline, and other factors. After a short discovery call we send a fixed proposal with one clear price — no hourly meters running and no surprises.
+- **How long does a website take?** A focused marketing site typically takes 6–10 weeks from kickoff to launch, including strategy, design, build, and content. Larger brand engagements can run 12–16 weeks.
+- **How long do apps and AI systems take?** A first mobile release typically takes 3–5 months to reach the stores. AI features and agents are faster — most land in 6–10 weeks, with the second half spent on evaluation, guardrails, and cost control rather than the demo. Agents that touch real workflows start with a paid pilot, then scale.
+- **What does your process look like?** Four phases: Discover, Design, Build, and Grow. You see progress every week, and the same senior team carries your project from strategy to launch — nothing gets lost in a handoff.
+- **Do you work with small businesses?** Yes — about half of our clients are teams of ten or fewer. We scope the work to fit real budgets and keep the process simple.
+- **What do you need from us to start?** One decision-maker, honest feedback, and whatever brand assets you already have. We take it from there — no homework packet required.
+- **Do you offer support after launch?** Yes. Every project includes a post-launch check-in, and most clients keep a simple monthly retainer for updates, content changes, and performance reviews.
+- **Who owns the work when the project ends?** You do. On final payment, all designs, code, content, and accounts are yours — transferred in full and documented, so you are never locked in.
+
+## Links
+
+- [llms-full.txt](https://alxizr.github.io/business-website/llms-full.txt): the complete site content in one file.
+- [Sitemap](https://alxizr.github.io/business-website/sitemap-index.xml): XML sitemap for search engines.

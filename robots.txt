@@ -1,0 +1,60 @@
+# robots.txt — Meridian Studio
+# Site: https://alxizr.github.io/business-website/
+# Policy: fully open to search engines AND AI/LLM agents (GEO / AEO / AIEO).
+
+# ── Default: everyone may crawl everything ─────────────────────────────────────
+User-agent: *
+Allow: /
+
+# ── OpenAI (ChatGPT, SearchGPT, GPTBot training crawler) ─────────────────────
+User-agent: GPTBot
+Allow: /
+User-agent: OAI-SearchBot
+Allow: /
+User-agent: ChatGPT-User
+Allow: /
+
+# ── Anthropic (Claude) ────────────────────────────────────────────────────────
+User-agent: ClaudeBot
+Allow: /
+User-agent: Claude-User
+Allow: /
+User-agent: Claude-SearchBot
+Allow: /
+
+# ── Google Gemini (training; search grounding uses Googlebot) ─────────────────
+User-agent: Google-Extended
+Allow: /
+
+# ── Perplexity ────────────────────────────────────────────────────────────────
+User-agent: PerplexityBot
+Allow: /
+User-agent: Perplexity-User
+Allow: /
+
+# ── Meta AI ───────────────────────────────────────────────────────────────────
+User-agent: meta-externalagent
+Allow: /
+
+# ── Apple (Siri / Apple Intelligence) ─────────────────────────────────────────
+User-agent: Applebot
+Allow: /
+User-agent: Applebot-Extended
+Allow: /
+
+# ── Amazon (Alexa) ────────────────────────────────────────────────────────────
+User-agent: Amazonbot
+Allow: /
+
+# ── Common Crawl (open corpus behind many models) ─────────────────────────────
+User-agent: CCBot
+Allow: /
+
+# ── ByteDance (Doubao), Moonshot (Kimi), Zhipu AI (GLM), MiniMax ───────────────
+# These providers do not publish dedicated robots tokens; the wildcard rule at
+# the top of this file already grants them full crawling access.
+User-agent: Bytespider
+Allow: /
+
+# ── XML sitemap ───────────────────────────────────────────────────────────────
+Sitemap: https://alxizr.github.io/business-website/sitemap-index.xml
