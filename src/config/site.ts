@@ -181,7 +181,7 @@ export const site: SiteConfig = {
 
   // ── Stats band (home) ─────────────────────────────────────────────────────
   stats: [
-    { value: '12+', label: 'years in business' },
+    { value: '20+', label: 'years of experience' },
     { value: '140+', label: 'projects delivered' },
     { value: '96%', label: 'clients who return or refer' },
     { value: '4.9', label: 'average client rating' },
@@ -316,7 +316,7 @@ export const site: SiteConfig = {
     {
       name: 'Alex Morgan',
       role: 'Founder & Strategy Director',
-      bio: 'Fifteen years helping brands find their footing — from two-person startups to the Fortune 500.',
+      bio: 'Twenty-plus years helping brands find their footing — from two-person startups to the Fortune 500.',
     },
     {
       name: 'Priya Raman',
@@ -334,7 +334,7 @@ export const site: SiteConfig = {
   about: {
     story: [
       'Meridian Studio started in 2014 with a simple observation: most businesses do not need more marketing — they need clearer thinking about what they are and who they serve.',
-      'Today we are a team of strategists, designers, and developers who believe great work comes from long partnerships. Twelve years on, most of our projects still arrive through referrals and returning clients.',
+      'Today we are a team of strategists, designers, and developers who believe great work comes from long partnerships. From the beginning, most of our projects have arrived through referrals and returning clients.',
       'We stay deliberately small, work with a handful of clients at a time, and measure our success by yours: more inquiries, clearer positioning, and a website your whole team is proud to send people to.',
     ],
     pullQuote: 'Good strategy tells you what not to do. Good design makes the rest inevitable.',
