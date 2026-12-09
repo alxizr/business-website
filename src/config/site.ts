@@ -414,6 +414,11 @@ export const site: SiteConfig = {
         'A focused marketing site typically takes 6–10 weeks from kickoff to launch, including strategy, design, build, and content. Larger brand engagements can run 12–16 weeks.',
     },
     {
+      question: 'How long do apps and AI systems take?',
+      answer:
+        'A first mobile release typically takes 3–5 months to reach the stores. AI features and agents are faster — most land in 6–10 weeks, with the second half spent on evaluation, guardrails, and cost control rather than the demo. Agents that touch real workflows start with a paid pilot, then scale.',
+    },
+    {
       question: 'What does your process look like?',
       answer:
         'Four phases: Discover, Design, Build, and Grow. You see progress every week, and the same senior team carries your project from strategy to launch — nothing gets lost in a handoff.',
