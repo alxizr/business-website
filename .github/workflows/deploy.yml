@@ -41,6 +41,11 @@ jobs:
       - name: Publish to gh-pages
         run: |
           cd dist
+          # GitHub Pages runs Jekyll by default, which silently drops
+          # underscore-prefixed directories like _astro/. The .nojekyll
+          # marker opts out; the gh-pages npm tool adds it automatically,
+          # this manual publish must do it explicitly.
+          touch .nojekyll
           git init -q
           git config user.name "alxizr"
           git config user.email "alxizr@users.noreply.github.com"
