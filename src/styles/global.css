@@ -110,12 +110,20 @@ h4 {
 
 a {
   color: var(--accent-deep);
+  /* Underlines are opt-in. Without this reset the browser default draws
+     an underline through the wordmark, buttons, and nav pills. */
+  text-decoration: none;
   text-decoration-thickness: 1px;
   text-underline-offset: 3px;
 }
 
 a:hover {
   color: var(--accent);
+}
+
+/* Inline text links inside footer copy keep the underline for affordance. */
+.site-footer p a {
+  text-decoration: underline;
 }
 
 :focus-visible {
@@ -418,7 +426,9 @@ a:hover {
   width: 100%;
   height: 2px;
   border-radius: 2px;
-  background: inherit;
+  /* Explicit color — `inherit` would fade out with the middle bar when
+     the open state sets it to transparent, leaving a blank button. */
+  background: var(--ink);
   transition:
     transform 0.2s ease,
     top 0.2s ease;
@@ -451,6 +461,9 @@ a:hover {
 
   .nav-toggle {
     display: inline-flex;
+    /* The nav is out of flow and the CTA is hidden at this width, so the
+       toggle needs to anchor itself to the right edge of the bar. */
+    margin-left: auto;
   }
 
   .site-nav {
@@ -550,7 +563,7 @@ a:hover {
   display: flex;
   flex-wrap: wrap;
   align-items: baseline;
-  gap: 0.5rem 1.7rem;
+  gap: 0.75rem 1.7rem;
   margin-top: 3.4rem;
 }
 
