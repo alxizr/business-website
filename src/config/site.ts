@@ -28,7 +28,11 @@ export type IconName =
   | 'check'
   | 'arrow'
   | 'chevron'
-  | 'star';
+  | 'star'
+  | 'code'
+  | 'device'
+  | 'sparkles'
+  | 'bot';
 
 export interface NavLink {
   label: string;
@@ -138,7 +142,7 @@ export const site: SiteConfig = {
   name: 'Meridian Studio',
   tagline: 'Strategy, design & technology for growing businesses',
   description:
-    'Meridian Studio is a full-service studio that helps ambitious businesses grow with clear strategy, thoughtful design, and reliable technology.',
+    'Meridian Studio is an engineering-led studio: production software, Android and iOS apps, AI and agent systems — plus the strategy, design, and web work that takes them to market.',
   url: 'https://alxizr.github.io',
 
   // ── Contact details ───────────────────────────────────────────────────────
@@ -173,7 +177,7 @@ export const site: SiteConfig = {
     title: 'We help ambitious businesses grow with clarity and craft.',
     emphasis: 'clarity and craft',
     lede:
-      'We are a small team of strategists, designers, and developers who build brands and websites that earn attention — and keep it.',
+      'We are a small team of engineers, designers, and strategists who ship production software, mobile apps, and AI systems — and the brands and websites that carry them.',
     primaryCta: { label: 'Start a project', href: '/contact' },
     secondaryCta: { label: 'Explore our services', href: '/services' },
     clients: ['Bloomfield & Co.', 'Northgate Logistics', 'Aster Labs', 'Fernwood Coffee'],
@@ -189,6 +193,54 @@ export const site: SiteConfig = {
 
   // ── Services ──────────────────────────────────────────────────────────────
   services: [
+    {
+      title: 'Software Engineering',
+      icon: 'code',
+      description:
+        'Applications, APIs, and integrations designed, built, and kept running in production — by engineers who ship to real users, not to slide decks.',
+      deliverables: [
+        'Application & platform development',
+        'API design & third-party integrations',
+        'Cloud infrastructure & CI/CD',
+        'Code audits & legacy modernization',
+      ],
+    },
+    {
+      title: 'Mobile Engineering',
+      icon: 'device',
+      description:
+        'Native Android and iOS apps shipped to both stores — performance, offline-first data, and release engineering that lands updates without drama.',
+      deliverables: [
+        'Native Android (Kotlin)',
+        'Native iOS (Swift)',
+        'App Store & Play Store launch',
+        'Crash monitoring & release engineering',
+      ],
+    },
+    {
+      title: 'AI Engineering',
+      icon: 'sparkles',
+      description:
+        'LLM-powered features that survive contact with production — retrieval, evaluation, and cost budgets included, because a demo is not a product.',
+      deliverables: [
+        'LLM feature design & integration',
+        'Retrieval & RAG pipelines',
+        'Evaluation, monitoring & guardrails',
+        'Latency & cost optimization',
+      ],
+    },
+    {
+      title: 'Agent Engineering',
+      icon: 'bot',
+      description:
+        'Agents that do real work — tool use, feedback loops, and humans in control — deployed against workflows that measurably pay for themselves.',
+      deliverables: [
+        'Agent workflow design',
+        'Tool & API integration',
+        'Agent evaluation & safety rails',
+        'Human-in-the-loop review',
+      ],
+    },
     {
       title: 'Brand Strategy',
       icon: 'compass',
