@@ -184,7 +184,7 @@ export const site: SiteConfig = {
     { value: '20+', label: 'years of experience' },
     { value: '140+', label: 'projects delivered' },
     { value: '96%', label: 'clients who return or refer' },
-    { value: '4.9', label: 'average client rating' },
+    { value: '5', label: 'clients at a time, tops' },
   ],
 
   // ── Services ──────────────────────────────────────────────────────────────

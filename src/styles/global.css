@@ -1369,7 +1369,9 @@ a:hover {
 
 .footer-bottom a {
   color: #d9d7d0;
-  padding-block: 0.25rem;
+  /* Vertical padding on an inline link grows the tap area past the
+     44px touch guideline without shifting the footer layout. */
+  padding-block: 0.5rem;
 }
 
 @media (max-width: 900px) {
