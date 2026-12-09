@@ -543,6 +543,14 @@ a:hover {
   .hero .kicker {
     display: none;
   }
+
+  /* The two hero CTAs side by side leave each pill cramped on phones;
+     stacked at full width they give one comfortable tap target per
+     row. The 404 hero-actions is scoped .notfound, so it is unaffected. */
+  .hero .hero-actions .btn {
+    width: 100%;
+    justify-content: center;
+  }
 }
 
 .hero-lede {
